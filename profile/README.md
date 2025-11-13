@@ -2,7 +2,6 @@
 
 ### **Advancing European Defence & Technology Sovereignty**
 
----
 
 ## 🚀 Who We Are
 
@@ -14,8 +13,6 @@ Indra Group brings **decades of global defence and technology expertise** to Ger
 - 🤖 **Artificial Intelligence**
 
 Through our German locations, we partner with defence and security organizations, delivering world-class capabilities that strengthen technological independence and operational excellence.
-
----
 
 ## 🛡️ Defence & Space Solutions
 
@@ -35,7 +32,20 @@ Integrated electronic warfare and satellite communication systems designed for m
 **In-Service Support & Lifecycle Management**  
 Comprehensive support infrastructure ensuring long-term operational readiness through advanced maintenance capabilities, local expertise, rapid response, and full lifecycle management of critical defence systems.
 
----
+
+## ✈️ Aeronautical Information Management
+
+### **Center of Excellence** for Air Traffic Management Solutions
+
+**Portfolio:**
+
+🗺️ **AIM/AIS** – Aeronautical Information Management & Services  
+📨 **MHS** – Message Handling Systems  
+🌐 **SWIM** – System Wide Information Management  
+🌦️ **MET** – Meteorological Systems  
+🎓 **ATM Training** – Professional aviation training
+
+*Delivering solutions that improve the **safety, speed, and punctuality** of aeronautical operations worldwide.*
 
 ## 🧠 IndraMind: AI-Powered Defence Intelligence
 
@@ -58,23 +68,6 @@ Real-Time Capabilities:
 - ⚖️ **Ethical** – Responsible AI development
 - 🔄 **Adaptable** – Cross-domain deployment
 
----
-
-## ✈️ Aeronautical Information Management
-
-### **Center of Excellence** for Air Traffic Management Solutions
-
-**Portfolio:**
-
-🗺️ **AIM/AIS** – Aeronautical Information Management & Services  
-📨 **MHS** – Message Handling Systems  
-🌐 **SWIM** – System Wide Information Management  
-🌦️ **MET** – Meteorological Systems  
-🎓 **ATM Training** – Professional aviation training
-
-*Delivering solutions that improve the **safety, speed, and punctuality** of aeronautical operations worldwide.*
-
----
 
 ## 📈 Global Reach, Local Expertise
 
@@ -92,13 +85,9 @@ Real-Time Capabilities:
 | **Countries (Local Presence)** | 46 |
 | **Countries (Operations)** | 140+ |
 
----
-
 ## 🌱 Committed to Sustainability
 
 Sustainability is embedded in our **strategy and culture**, responding to present and future social and environmental challenges.
-
----
 
 ## 🤝 Partner With Us
 
